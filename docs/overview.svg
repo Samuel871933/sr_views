@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 470" font-family="system-ui,-apple-system,Segoe UI,sans-serif">
+<rect width="880" height="470" rx="14" fill="#0f1115" stroke="#262c37"/>
+<defs><marker id="a" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L8 4L0 8Z" fill="#7d8796"/></marker></defs>
+
+<text x="24" y="34" font-size="11" letter-spacing="1.5" fill="#7d8796">NAVIGATEUR · REACT 19 + AG GRID COMMUNITY</text>
+<rect x="24" y="46" width="250" height="150" rx="10" fill="#10313a" stroke="#25b9d7" stroke-width="1.5"/>
+<text x="149" y="74" font-size="15" font-weight="600" fill="#c9f1fa" text-anchor="middle">Grille SR Views</text>
+<text x="44" y="100" font-size="11.5" fill="#a9d9e4">· colonnes, filtres, tri multi-colonnes</text>
+<text x="44" y="120" font-size="11.5" fill="#a9d9e4">· défilement infini par blocs de 100</text>
+<text x="44" y="140" font-size="11.5" fill="#a9d9e4">· édition inline et en masse</text>
+<text x="44" y="160" font-size="11.5" fill="#a9d9e4">· vues enregistrées, export CSV</text>
+<text x="44" y="180" font-size="11.5" fill="#a9d9e4">· 1re page préchargée dans le HTML</text>
+
+<path d="M274 100H352" stroke="#7d8796" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="313" y="92" font-size="10.5" fill="#7d8796" text-anchor="middle">JSON</text>
+<path d="M352 140H274" stroke="#7d8796" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="313" y="156" font-size="10.5" fill="#7d8796" text-anchor="middle">lignes + ms</text>
+
+<text x="354" y="34" font-size="11" letter-spacing="1.5" fill="#7d8796">SERVEUR · PRESTASHOP 1.7 → 9</text>
+<rect x="354" y="46" width="250" height="150" rx="10" fill="#2a2440" stroke="#8a7fd0" stroke-width="1.5"/>
+<text x="479" y="74" font-size="15" font-weight="600" fill="#ddd6ff" text-anchor="middle">AdminSrViewsController</text>
+<text x="374" y="100" font-size="11.5" fill="#c9c2f0">· ModuleAdminController (stable 1.7 → 9)</text>
+<text x="374" y="120" font-size="11.5" fill="#c9c2f0">· droits = ceux de la page native</text>
+<text x="374" y="140" font-size="11.5" fill="#c9c2f0">· rows / count / save / bulk / export</text>
+<text x="374" y="160" font-size="11.5" fill="#c9c2f0">· écritures via ObjectModel du core</text>
+<text x="374" y="180" font-size="11.5" fill="#c9c2f0">· statut via OrderHistory (mails)</text>
+
+<path d="M604 120H680" stroke="#7d8796" stroke-width="1.5" marker-end="url(#a)"/>
+<text x="682" y="34" font-size="11" letter-spacing="1.5" fill="#7d8796">BASE MYSQL</text>
+<rect x="682" y="46" width="174" height="150" rx="10" fill="#161a21" stroke="#262c37"/>
+<text x="769" y="74" font-size="13" font-weight="600" fill="#d7dce4" text-anchor="middle">Tables du core</text>
+<text x="700" y="98" font-size="11" fill="#7d8796">orders, customer, product…</text>
+<text x="769" y="128" font-size="13" font-weight="600" fill="#d7dce4" text-anchor="middle">Tables du module</text>
+<text x="700" y="150" font-size="11" fill="#7d8796">sr_views_view · _field</text>
+<text x="700" y="166" font-size="11" fill="#7d8796">sr_views_calc · _entity</text>
+<text x="700" y="182" font-size="11" fill="#7d8796">sr_views_extra_&lt;entité&gt;</text>
+
+<text x="24" y="236" font-size="11" letter-spacing="1.5" fill="#7d8796">D'OÙ VIENNENT LES COLONNES</text>
+<rect x="24" y="248" width="200" height="94" rx="8" fill="#161a21" stroke="#262c37"/>
+<circle cx="44" cy="270" r="6" fill="#25b9d7"/>
+<text x="58" y="274" font-size="12.5" font-weight="600" fill="#d7dce4">ObjectModel</text>
+<text x="40" y="296" font-size="10.5" fill="#7d8796">les champs de $definition,</text>
+<text x="40" y="311" font-size="10.5" fill="#7d8796">ceux des modules aussi,</text>
+<text x="40" y="326" font-size="10.5" fill="#7d8796">sans configuration</text>
+
+<rect x="236" y="248" width="200" height="94" rx="8" fill="#161a21" stroke="#262c37"/>
+<circle cx="256" cy="270" r="6" fill="#e5c07b"/>
+<text x="270" y="274" font-size="12.5" font-weight="600" fill="#d7dce4">Relations</text>
+<text x="252" y="296" font-size="10.5" fill="#7d8796">client, adresses, pays, statut,</text>
+<text x="252" y="311" font-size="10.5" fill="#7d8796">marque, stock… jointes</text>
+<text x="252" y="326" font-size="10.5" fill="#7d8796">seulement si affichées</text>
+
+<rect x="448" y="248" width="200" height="94" rx="8" fill="#161a21" stroke="#262c37"/>
+<circle cx="468" cy="270" r="6" fill="#c58fb5"/>
+<text x="482" y="274" font-size="12.5" font-weight="600" fill="#d7dce4">Calculs</text>
+<text x="464" y="296" font-size="10.5" fill="#7d8796">nb commandes, CA, quantité</text>
+<text x="464" y="311" font-size="10.5" fill="#7d8796">vendue… et ceux que tu crées</text>
+<text x="464" y="326" font-size="10.5" fill="#7d8796">(somme, moyenne, min, max)</text>
+
+<rect x="660" y="248" width="196" height="94" rx="8" fill="#161a21" stroke="#262c37"/>
+<circle cx="680" cy="270" r="6" fill="#7bc47f"/>
+<text x="694" y="274" font-size="12.5" font-weight="600" fill="#d7dce4">Champs perso</text>
+<text x="676" y="296" font-size="10.5" fill="#7d8796">vraies colonnes typées,</text>
+<text x="676" y="311" font-size="10.5" fill="#7d8796">indexées si filtrables,</text>
+<text x="676" y="326" font-size="10.5" fill="#7d8796">éditables dans la grille</text>
+
+<text x="24" y="382" font-size="11" letter-spacing="1.5" fill="#7d8796">ENTITÉS</text>
+<rect x="24" y="394" width="412" height="52" rx="8" fill="#161a21" stroke="#262c37"/>
+<text x="40" y="416" font-size="12.5" font-weight="600" fill="#d7dce4">Soignées : Commandes · Clients · Produits · Déclinaisons</text>
+<text x="40" y="434" font-size="10.5" fill="#7d8796">libellés, colonnes par défaut, calculs prêts à l'emploi</text>
+<rect x="448" y="394" width="408" height="52" rx="8" fill="#161a21" stroke="#262c37"/>
+<text x="464" y="416" font-size="12.5" font-weight="600" fill="#d7dce4">Découvertes : toute classe ObjectModel de la boutique</text>
+<text x="464" y="434" font-size="10.5" fill="#7d8796">adresses, transporteurs, mouvements de stock… ajoutées d'un clic</text>
+</svg>
