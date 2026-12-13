@@ -1,0 +1,20 @@
+{
+  "name": "sr-views-ui",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite build --watch"
+  },
+  "dependencies": {
+    "@ag-grid-community/locale": "^37.0.0",
+    "ag-grid-community": "^37.0.0",
+    "ag-grid-react": "^37.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.2"
+  }
+}

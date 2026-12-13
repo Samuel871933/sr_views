@@ -1,0 +1,17 @@
+# Dependencies / build cache (views/dist is committed so the module works without a build)
+_dev/node_modules/
+_dev/.vite/
+
+# Secrets / local config
+.env
+.env.*
+*.pem
+*.key
+
+# Archives, logs, OS/editor files
+*.zip
+*.log
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
