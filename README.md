@@ -14,6 +14,7 @@
   <img src="https://img.shields.io/badge/PHP-7.1%2B-8a7fd0?style=flat-square&labelColor=161a21" alt="PHP 7.1+">
   <img src="https://img.shields.io/badge/UI-React%2019%20%2B%20AG%20Grid%20Community-8a7fd0?style=flat-square&labelColor=161a21" alt="React 19 + AG Grid Community">
   <img src="https://img.shields.io/badge/overrides-aucun-7bc47f?style=flat-square&labelColor=161a21" alt="Aucun override">
+  <a href="LICENSE"><img src="https://img.shields.io/badge/licence-MIT%20%2B%20Commons%20Clause-8a7fd0?style=flat-square&labelColor=161a21" alt="Licence MIT + Commons Clause"></a>
   <img src="https://img.shields.io/badge/version-0.3.0-7d8796?style=flat-square&labelColor=161a21" alt="Version 0.3.0">
 </p>
 
@@ -26,7 +27,8 @@
   <a href="#colonnes-calculées">Calculs</a> ·
   <a href="#droits-et-sécurité">Sécurité</a> ·
   <a href="#développer">Développer</a> ·
-  <a href="#limites">Limites</a>
+  <a href="#limites">Limites</a> ·
+  <a href="#licence">Licence</a>
 </p>
 
 <p align="center"><img src="docs/overview.svg" width="100%" alt="La grille React appelle en JSON le contrôleur admin du module, qui construit le SQL et écrit via les ObjectModel du core. Les colonnes viennent des définitions ObjectModel, des relations, des calculs et des champs personnalisés."></p>
@@ -202,3 +204,10 @@ npm run dev       # recompile à chaque modification
 - Les entités découvertes n'ont pas de colonnes calculées prêtes à l'emploi, seulement celles que tu crées.
 - La liste des entités découvertes est en cache. Après l'installation d'un module qui ajoute des classes, vide le cache de PrestaShop.
 - Il n'y a pas d'historique des modifications faites depuis la grille, en dehors de ce que le core et les modules enregistrent déjà via leurs hooks.
+
+## Licence
+
+[MIT + Commons Clause](LICENSE) : gratuit, avec interdiction de revendre.
+
+- **Autorisé :** utiliser le module gratuitement, y compris sur ta propre boutique en production, le modifier, le copier et le redistribuer gratuitement, en gardant le fichier `LICENSE`.
+- **Interdit :** vendre le module ou un dérivé, ou faire payer un produit ou un service dont la valeur repose essentiellement sur lui : revente sur une marketplace, hébergement, installation ou support payants. Pour un usage commercial de ce type, contacte l'auteur.
